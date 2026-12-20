@@ -1,0 +1,33 @@
+src/housing_v1.py:2:1: F401 'numpy as np' imported but unused
+src/housing_v1.py:2:1: F401 'os' imported but unused
+src/housing_v1.py:2:1: F401 'math' imported but unused
+src/housing_v1.py:2:20: E401 multiple imports on one line
+src/housing_v1.py:3:1: F401 'json' imported but unused
+src/housing_v1.py:9:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:12:5: E722 do not use bare 'except'
+src/housing_v1.py:17:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:26:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:30:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:41:101: E501 line too long (128 > 100 characters)
+src/housing_v1.py:44:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:55:101: E501 line too long (128 > 100 characters)
+src/housing_v1.py:58:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:70:101: E501 line too long (128 > 100 characters)
+src/housing_v1.py:73:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:98:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:104:18: E701 multiple statements on one line (colon)
+src/housing_v1.py:107:1: E302 expected 2 blank lines, found 1
+src/housing_v1.py:108:5: F824 `global result` is unused: name is never assigned in scope
+src/housing_v1.py:114:24: E702 multiple statements on one line (semicolon)
+src/housing_v1.py:114:48: E702 multiple statements on one line (semicolon)
+src/housing_v1.py:114:70: E702 multiple statements on one line (semicolon)
+src/housing_v1.py:114:93: E702 multiple statements on one line (semicolon)
+src/housing_v1.py:114:101: E501 line too long (150 > 100 characters)
+src/housing_v1.py:114:120: E702 multiple statements on one line (semicolon)
+src/housing_v1.py:116:23: E701 multiple statements on one line (colon)
+src/housing_v1.py:116:101: E501 line too long (114 > 100 characters)
+src/housing_v1.py:117:25: E701 multiple statements on one line (colon)
+src/housing_v1.py:117:101: E501 line too long (106 > 100 characters)
+src/housing_v1.py:118:24: E701 multiple statements on one line (colon)
+src/housing_v1.py:119:28: E701 multiple statements on one line (colon)
+src/housing_v1.py:123:1: E305 expected 2 blank lines after class or function definition, found 1

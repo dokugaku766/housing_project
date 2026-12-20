@@ -1,0 +1,45 @@
+Timer unit: 0.001 s
+
+Total time: 6.03012 s
+File: /home/claude/pp/proj/housing_project/src/housing_v2.py
+Function: aggregate_by at line 39
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+    39                                           def aggregate_by(df, value_of):
+    40                                               """Собирает значения value_of(row) в словарь по группам GROUP_KEY."""
+    41         3          0.0      0.0      0.0      groups = {}
+    42     59004       4300.3      0.1     71.3      for _, row in df.iterrows():
+    43     59001       1722.6      0.0     28.6          groups.setdefault(row[GROUP_KEY], []).append(value_of(row))
+    44         6          0.0      0.0      0.0      return {
+    45        15          7.2      0.5      0.1          key: {"mean": sum(vals) / len(vals), "median": median(vals), "n": len(vals)}
+    46        21          0.0      0.0      0.0          for key, vals in groups.items()
+    47                                               }
+
+Total time: 1.75726 s
+File: /home/claude/pp/proj/housing_project/src/housing_v2.py
+Function: bedrooms_ratio at line 66
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+    66                                           def bedrooms_ratio(df):
+    67                                               """Средняя доля спален в общем числе комнат."""
+    68         1       1757.1   1757.1    100.0      ratios = [row["total_bedrooms"] / row["total_rooms"] for _, row in df.iterrows()]
+    69         1          0.2      0.2      0.0      return sum(ratios) / len(ratios)
+
+Total time: 0.024244 s
+File: /home/claude/pp/proj/housing_project/src/housing_v2.py
+Function: count_income_categories at line 55
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+    55                                           def count_income_categories(df):
+    56                                               """Считает число и долю (%) районов в каждой категории дохода."""
+    57         1          0.0      0.0      0.0      counts = {}
+    58     19668          5.4      0.0     22.5      for income in df["median_income"]:
+    59     19667         13.5      0.0     55.5          label = income_category(income)
+    60     19667          5.3      0.0     21.9          counts[label] = counts.get(label, 0) + 1
+    61         1          0.0      0.0      0.1      total = len(df)
+    62         1          0.0      0.0      0.1      shares = {label: round(n * 100 / total, 1) for label, n in counts.items()}
+    63         1          0.0      0.0      0.0      return counts, shares
+

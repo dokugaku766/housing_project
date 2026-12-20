@@ -1,0 +1,4 @@
+housing_v2 data/housing.csv: 1.103 c
+housing_v3 data/housing.csv: 0.016 c
+housing_v2 data/housing_x10.csv: 13.912 c
+housing_v3 data/housing_x10.csv: 0.105 c

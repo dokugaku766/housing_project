@@ -1,0 +1,21 @@
+housing_v3: 0.11 c, пик памяти 98.5 МиБ
+         21744 function calls (21165 primitive calls) in 0.110 seconds
+
+   Ordered by: cumulative time
+   List reduced from 880 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001    0.110    0.110 housing_v3.py:90(main)
+        1    0.000    0.000    0.053    0.053 housing_v3.py:23(load_data)
+        1    0.000    0.000    0.052    0.052 readers.py:1314(read_csv)
+        1    0.000    0.000    0.052    0.052 readers.py:350(_read)
+        1    0.000    0.000    0.051    0.051 readers.py:3025(read)
+        1    0.041    0.041    0.050    0.050 c_parser_wrapper.py:281(read)
+        1    0.000    0.000    0.036    0.036 housing_v3.py:59(build_report)
+        3    0.000    0.000    0.028    0.009 housing_v3.py:36(aggregate_by)
+     12/3    0.000    0.000    0.023    0.008 generic.py:324(aggregate)
+        3    0.000    0.000    0.023    0.008 generic.py:520(_aggregate_multiple_funcs)
+        1    0.000    0.000    0.021    0.021 housing_v3.py:28(clean_data)
+        6    0.000    0.000    0.018    0.003 groupby.py:1530(_cython_agg_general)
+
+

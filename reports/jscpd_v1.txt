@@ -1,0 +1,29 @@
+Clone found (python):
+ - src/housing_v1.py [44:20 - 50:66] (6 lines, 103 tokens)
+   src/housing_v1.py [30:19 - 36:71]
+
+Clone found (python):
+ - src/housing_v1.py [52:55 - 58:19] (6 lines, 87 tokens)
+   src/housing_v1.py [38:60 - 44:20]
+
+Clone found (python):
+ - src/housing_v1.py [58:19 - 64:10] (6 lines, 81 tokens)
+   src/housing_v1.py [30:19 - 36:15]
+
+Clone found (python):
+ - src/housing_v1.py [67:37 - 73:15] (6 lines, 86 tokens)
+   src/housing_v1.py [38:61 - 44:20]
+
+┌────────┬────────────────┬─────────────┬──────────────┬──────────────┬──────────────────┬───────────────────┐
+│ Format │ Files analyzed │ Total lines │ Total tokens │ Clones found │ Duplicated lines │ Duplicated tokens │
+├────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ python │ 1              │ 126         │ 1659         │ 4            │ 24 (19.05%)      │ 357 (21.52%)      │
+├────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ Total: │ 1              │ 126         │ 1659         │ 4            │ 24 (19.05%)      │ 357 (21.52%)      │
+└────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘
+Found 4 clones.
+time: 19.303ms
+
+💡 Auto-refactor with AI: npx skills add kucherenko/jscpd
+🎩 New: Gangsta Agents — discipline your AI coding → gangsta.page
+💖 Support jscpd project → https://opencollective.com/jscpd

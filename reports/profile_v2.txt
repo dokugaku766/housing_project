@@ -1,0 +1,21 @@
+housing_v2: 50.18 c, пик памяти 187.1 МиБ
+         111324758 function calls (108177814 primitive calls) in 50.179 seconds
+
+   Ordered by: cumulative time
+   List reduced from 683 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001   50.179   50.179 housing_v2.py:103(main)
+        1    0.007    0.007   50.103   50.103 housing_v2.py:72(build_report)
+        3    1.291    0.430   38.672   12.891 housing_v2.py:39(aggregate_by)
+   786684    1.448    0.000   35.938    0.000 frame.py:1318(iterrows)
+   786684    4.279    0.000   32.755    0.000 series.py:360(__init__)
+   786697    5.483    0.000   12.395    0.000 construction.py:580(sanitize_array)
+  1770030    2.146    0.000   11.864    0.000 series.py:1088(__getitem__)
+        1    0.289    0.289   11.283   11.283 housing_v2.py:66(bedrooms_ratio)
+  1770030    1.330    0.000    6.315    0.000 series.py:1172(_get_value)
+30288522/30288502    4.085    0.000    5.782    0.000 {built-in method builtins.isinstance}
+   786684    1.353    0.000    4.878    0.000 managers.py:2087(from_array)
+   786687    0.936    0.000    4.187    0.000 generic.py:6436(__setattr__)
+
+
